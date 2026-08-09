@@ -1,0 +1,13 @@
+{
+  "name": "finance-sync-relay",
+  "version": "1.0.0",
+  "description": "خادم ترحيل خفيف لربط أجهزة نظام المعاملات المالية عبر الإنترنت",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
